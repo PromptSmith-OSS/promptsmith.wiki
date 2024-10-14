@@ -1,1 +1,1 @@
-[PromptSmith](https://promptsmith.dev/) | [Github Repo](https://github.com/PromptSmith-OSS/promptsmith) | [Documentation](https://github.com/PromptSmith-OSS/promptsmith/wiki)
+[PromptSmith](https://promptsmith.dev/) | [Documentation](https://github.com/PromptSmith-OSS/promptsmith/wiki) | [Github Repo](https://github.com/PromptSmith-OSS/promptsmith) | [Python SDK](https://github.com/PromptSmith-OSS/promptsmith-python-sdk) | [JS SDK]([Python SDK](https://github.com/PromptSmith-OSS/promptsmith-js-sdk))
