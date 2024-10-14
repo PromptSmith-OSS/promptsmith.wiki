@@ -1,1 +1,1 @@
-[PromptSmith](https://promptsmith.dev/)|[Github Repo](https://github.com/PromptSmith-OSS/promptsmith)
+[PromptSmith](https://promptsmith.dev/) | [Github Repo](https://github.com/PromptSmith-OSS/promptsmith)
